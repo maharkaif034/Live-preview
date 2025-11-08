@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuroSwift Auto Services | Dubai's #1 Luxury & Fast Jumpstart</title>
+    <meta name="description" content="24/7 Car Jumpstart Service in Dubai. Arriving in 8 minutes! Trusted by luxury car owners. Battery replacement, roadside assistance. Call now.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        'euro-dark': '#0F172A',
+                        'euro-darker': '#020617',
+                        'euro-accent': '#FACC15', // Gold/Yellow
+                        'euro-red': '#DC2626',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .premium-gradient { background: linear-gradient(135deg, #0F172A 0%, #020617 100%); }
+        .text-glow { text-shadow: 0 0 20px rgba(250, 204, 21, 0.3); }
+    </style>
+</head>
+<body class="antialiased bg-slate-50 text-slate-800">
+
+    <!-- ================= HEADER ================= -->
+    <header id="main-header" class="fixed w-full top-0 z-50 transition-all duration-500 py-4 bg-transparent">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#" class="text-2xl md:text-3xl font-black text-white italic tracking-tighter">
+                    EURO<span class="text-euro-accent">SWIFT</span>
+                </a>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden xl:flex items-center gap-6">
+                <nav class="flex gap-5 text-slate-300 font-medium text-[13px] uppercase tracking-wide">
+                    <a href="#why-us" class="hover:text-euro-accent transition">Why Us</a>
+                    <a href="#services" class="hover:text-euro-accent transition">Services</a>
+                    <a href="#process" class="hover:text-euro-accent transition">Process</a>
+                    <a href="#luxury" class="text-euro-accent transition"><i class="fas fa-crown"></i> Luxury</a>
+                    <a href="#case-studies" class="hover:text-euro-accent transition">Stories</a>
+                    <a href="#about" class="hover:text-euro-accent transition">About</a>
+                </nav>
+                <div class="h-6 w-px bg-white/20"></div>
+                <div class="flex gap-3">
+                     <a href="https://wa.me/971500000000" class="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full font-bold text-sm transition transform hover:scale-105">
+                        <i class="fab fa-whatsapp text-lg"></i> WhatsApp
+                    </a>
+                    <a href="tel:+971500000000" class="flex items-center gap-2 bg-euro-accent hover:bg-yellow-400 text-euro-dark px-5 py-2 rounded-full font-bold text-sm transition transform hover:scale-105 animate-pulse">
+                        <i class="fas fa-phone-alt"></i> CALL NOW
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="xl:hidden text-white text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-euro-dark border-t border-white/10 p-4 absolute w-full shadow-2xl">
+            <nav class="flex flex-col gap-4 text-center">
+                <a href="#why-us" class="text-slate-300 py-2">Why Us</a>
+                <a href="#services" class="text-slate-300 py-2">Services</a>
+                <a href="#process" class="text-slate-300 py-2">Our Process</a>
+                <a href="#luxury" class="text-euro-accent py-2 font-bold"><i class="fas fa-crown mr-2"></i> Luxury Cars</a>
+                <a href="#case-studies" class="text-slate-300 py-2">Success Stories</a>
+                <a href="#about" class="text-slate-300 py-2">About Us</a>
+                <a href="tel:+971500000000" class="bg-euro-accent text-euro-dark py-3 rounded-full font-bold flex justify-center items-center gap-2">
+                    <i class="fas fa-phone-alt"></i> EMERGENCY CALL
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="relative pt-36 pb-20 lg:pt-52 lg:pb-40 overflow-hidden premium-gradient">
+        <div class="absolute inset-0 z-0 opacity-25 bg-[url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80')] bg-cover bg-center"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <span class="inline-flex items-center py-1 px-4 rounded-full bg-euro-red/90 text-white text-sm font-bold mb-8 animate-bounce shadow-lg shadow-red-900/20">
+                <i class="fas fa-bolt mr-2"></i> ARRIVING IN 8 MINUTES
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6 leading-none tracking-tight">
+                CAR WON'T START?
+                <span class="block text-euro-accent mt-2 text-glow">WE FIX IT NOW.</span>
+            </h1>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                Dubai’s fastest, most trusted jumpstart service. From family SUVs to Supercars, we get you back on the road safely in minutes.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:+971500000000" class="flex items-center justify-center gap-3 bg-euro-accent hover:bg-yellow-400 text-euro-dark px-8 py-4 rounded-full font-black text-xl transition transform hover:scale-105 shadow-xl shadow-yellow-500/20">
+                    <i class="fas fa-phone-volume"></i> GET HELP IN 8 MINS
+                </a>
+                <a href="https://wa.me/971500000000" class="flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white backdrop-blur-md border-2 border-white/30 px-8 py-4 rounded-full font-bold text-xl transition">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LUXURY TRUST BADGE ================= -->
+    <section id="luxury" class="bg-euro-darker py-8 border-b border-white/5 relative overflow-hidden">
+        <div class="container mx-auto px-4">
+            <p class="text-center text-slate-400 uppercase tracking-[0.3em] text-xs font-bold mb-8">⚡ Trusted by Dubai’s Exclusive Car Owners ⚡</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-60">
+                <i class="fab fa-asymmetrik text-4xl text-white" title="Supercars"></i>
+                <i class="fas fa-car-side text-4xl text-white" title="Luxury Sedans"></i>
+                <i class="fas fa-shield-alt text-4xl text-white" title="Armored Vehicles"></i>
+                <i class="fas fa-bolt text-4xl text-white" title="Electric Vehicles"></i>
+                <i class="fas fa-horse-head text-4xl text-white" title="Ferrari/Mustang"></i>
+            </div>
+            <div class="text-center mt-8 max-w-2xl mx-auto">
+                <p class="text-slate-300 text-sm">
+                    <i class="fas fa-lock text-euro-accent mr-2"></i> We use specialized <strong>Voltage-Safe</strong> equipment designed for sensitive electronics in Lamborghini, Ferrari, Rolls Royce, and Bentleys. Zero risk of damage.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section id="why-us" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold text-euro-dark mb-4">Why Dubai Chooses EuroSwift</h2>
+                <div class="w-20 h-1 bg-euro-accent mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 bg-slate-50 rounded-3xl hover:bg-euro-dark group transition duration-500">
+                    <i class="fas fa-stopwatch text-5xl text-euro-dark group-hover:text-euro-accent mb-6 transition duration-500"></i>
+                    <h3 class="text-xl font-bold text-euro-dark group-hover:text-white mb-3">8-Minute Response</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300">Stationed across Marina, Downtown, and JLT for instant arrival.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 bg-slate-50 rounded-3xl hover:bg-euro-dark group transition duration-500">
+                    <i class="fas fa-moon text-5xl text-euro-dark group-hover:text-euro-accent mb-6 transition duration-500"></i>
+                    <h3 class="text-xl font-bold text-euro-dark group-hover:text-white mb-3">24/7/365 Service</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300">Midnight or midday, weekends or holidays. We never sleep.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 bg-slate-50 rounded-3xl hover:bg-euro-dark group transition duration-500">
+                    <i class="fas fa-wallet text-5xl text-euro-dark group-hover:text-euro-accent mb-6 transition duration-500"></i>
+                    <h3 class="text-xl font-bold text-euro-dark group-hover:text-white mb-3">Transparent Pricing</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300">Affordable, flat rates. No hidden "emergency" fees ever.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="p-8 bg-slate-50 rounded-3xl hover:bg-euro-dark group transition duration-500">
+                    <i class="fas fa-user-shield text-5xl text-euro-dark group-hover:text-euro-accent mb-6 transition duration-500"></i>
+                    <h3 class="text-xl font-bold text-euro-dark group-hover:text-white mb-3">Certified Experts</h3>
+                    <p class="text-slate-600 group-hover:text-slate-300">Trained to handle everything from Nissan Patrols to McLarens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section id="services" class="py-24 bg-slate-100">
+        <div class="container mx-auto px-4">
+             <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-euro-dark font-bold uppercase tracking-widest text-sm opacity-60">What We Do Best</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-euro-dark mt-2 mb-6">Premium Vehicle Services</h2>
+                <p class="text-slate-600 text-lg">Designed for every driver, every car, and every emergency in Dubai.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Image -->
+                <div class="relative h-[600px] rounded-3xl overflow-hidden shadow-2xl">
+                     <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Car Mechanic Dubai" class="absolute inset-0 w-full h-full object-cover">
+                     <div class="absolute inset-0 bg-euro-dark/40"></div>
+                     <div class="absolute bottom-0 left-0 p-8 md:p-12">
+                         <div class="bg-euro-accent text-euro-dark font-bold inline-block px-4 py-2 rounded mb-4">
+                            <i class="fas fa-star"></i> 100% Satisfaction Guarantee
+                         </div>
+                         <h3 class="text-white text-3xl font-bold">Vehicle Rescue Experts.</h3>
+                     </div>
+                </div>
+
+                <!-- Right: Services Accordion -->
+                <div class="space-y-4">
+                    <!-- Service 1 -->
+                    <details class="group bg-white rounded-2xl shadow-sm open:shadow-md transition-all" open>
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <h3 class="text-xl font-bold text-euro-dark flex items-center gap-3">
+                                <i class="fas fa-battery-bolt text-euro-accent"></i> 24/7 Car Jumpstart Service
+                            </h3>
+                            <span class="transition group-open:rotate-180">
+                                <i class="fas fa-chevron-down text-slate-400"></i>
+                            </span>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-600 border-t border-slate-100 pt-4 ml-2">
+                            Our 24-hour team works round the clock. Whether it’s 2 AM or 2 PM, we’re always ready for your emergency request. No delays, no excuses—just quick, reliable service.
+                        </div>
+                    </details>
+
+                    <!-- Service 2 -->
+                    <details class="group bg-white rounded-2xl shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <h3 class="text-xl font-bold text-euro-dark flex items-center gap-3">
+                                <i class="fas fa-truck-fast text-euro-accent"></i> Mobile Battery Replacement
+                            </h3>
+                            <span class="transition group-open:rotate-180">
+                                <i class="fas fa-chevron-down text-slate-400"></i>
+                            </span>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-600 border-t border-slate-100 pt-4 ml-2">
+                            Sometimes it's too weak to jump. We bring the battery shop to you. We test, replace, and install trusted brands like Amaron, Varta, and Bosch right on the spot.
+                            <ul class="mt-3 space-y-1 font-medium text-euro-dark">
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> Competitive pricing</li>
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> Manufacturer Warranty</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Service 3 -->
+                    <details class="group bg-white rounded-2xl shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <h3 class="text-xl font-bold text-euro-dark flex items-center gap-3">
+                                <i class="fas fa-car-burst text-euro-accent"></i> Vehicle Recovery Support
+                            </h3>
+                            <span class="transition group-open:rotate-180">
+                                <i class="fas fa-chevron-down text-slate-400"></i>
+                            </span>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-600 border-t border-slate-100 pt-4 ml-2">
+                            Our team doesn’t stop at jumpstarting. We offer full roadside assistance including towing, diagnostics, and alternator checks if the issue is deeper than just a dead battery.
+                        </div>
+                    </details>
+
+                     <!-- Service 4 -->
+                     <details class="group bg-white rounded-2xl shadow-sm open:shadow-md transition-all">
+                        <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                            <h3 class="text-xl font-bold text-euro-dark flex items-center gap-3">
+                                <i class="fas fa-gem text-euro-accent"></i> Luxury & Hybrid Expertise
+                            </h3>
+                            <span class="transition group-open:rotate-180">
+                                <i class="fas fa-chevron-down text-slate-400"></i>
+                            </span>
+                        </summary>
+                        <div class="px-6 pb-6 text-slate-600 border-t border-slate-100 pt-4 ml-2">
+                            We are the most trusted team for sensitive vehicles. From Luxury Sedans and SUVs to Hybrid and Electric cars, we have the specialized equipment to jumpstart them safely.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROCESS SECTION ================= -->
+    <section id="process" class="py-24 bg-euro-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-6"><span class="text-euro-accent">8 Minutes</span> to Get Back on Road</h2>
+                <p class="text-slate-300 max-w-2xl mx-auto">Our process is simple, quick, and completely safe for your car’s system. Fastest in Dubai.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+                <!-- Step 1 -->
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                    <div class="text-4xl text-euro-accent mb-4"><i class="fas fa-phone-alt"></i></div>
+                    <h4 class="font-bold mb-2">1. You Call Us</h4>
+                    <p class="text-sm text-slate-400">Immediate response via phone or WhatsApp.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                    <div class="text-4xl text-euro-accent mb-4"><i class="fas fa-motorcycle"></i></div>
+                    <h4 class="font-bold mb-2">2. Fast Arrival</h4>
+                    <p class="text-sm text-slate-400">Reaching your location within minutes.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                    <div class="text-4xl text-euro-accent mb-4"><i class="fas fa-clipboard-check"></i></div>
+                    <h4 class="font-bold mb-2">3. Inspection</h4>
+                    <p class="text-sm text-slate-400">Pro check of battery and cables.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                    <div class="text-4xl text-euro-accent mb-4"><i class="fas fa-bolt"></i></div>
+                    <h4 class="font-bold mb-2">4. Safe Jump</h4>
+                    <p class="text-sm text-slate-400">Using advanced, safe booster packs.</p>
+                </div>
+                <!-- Step 5 -->
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition">
+                    <div class="text-4xl text-euro-accent mb-4"><i class="fas fa-vial"></i></div>
+                    <h4 class="font-bold mb-2">5. System Test</h4>
+                    <p class="text-sm text-slate-400">Verifying alternator and voltage.</p>
+                </div>
+                <!-- Step 6 -->
+                <div class="p-6 bg-euro-accent rounded-2xl text-euro-dark transform lg:scale-110 shadow-lg shadow-yellow-500/20 z-10">
+                    <div class="text-4xl mb-4"><i class="fas fa-smile-beam"></i></div>
+                    <h4 class="font-black mb-2">6. Drive Away!</h4>
+                    <p class="text-sm font-bold">Happy, confident, and safe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6 CASE STUDIES GRID ================= -->
+    <section id="case-studies" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-euro-accent font-bold uppercase tracking-widest">Real Stories</span>
+                <h2 class="text-4xl font-bold text-euro-dark mt-2">Recent Dubai Rescues</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Case Study 1 -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-12 h-12 rounded-full" alt="Ahmed">
+                        <div><h4 class="font-bold text-euro-dark">Ahmed K.</h4><span class="text-xs text-slate-500">Business Bay | 8:15 AM</span></div>
+                    </div>
+                    <p class="text-slate-600 italic mb-4">"Late for a huge meeting. Car dead. EuroSwift arrived in 8 mins literal. Saved my job!"</p>
+                    <span class="text-xs font-bold text-green-600 bg-green-100 px-2 py-1 rounded-full">JUMPSTART & BATTERY REPLACED</span>
+                </div>
+
+                <!-- Case Study 2 (Luxury) -->
+                <div class="bg-euro-dark p-6 rounded-2xl shadow-sm hover:shadow-md transition text-white border border-euro-accent/20">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-12 h-12 rounded-full border-2 border-euro-accent" alt="Sarah">
+                        <div><h4 class="font-bold text-euro-accent">Sarah M.</h4><span class="text-xs text-slate-400">Palm Jumeirah | Range Rover</span></div>
+                    </div>
+                    <p class="text-slate-300 italic mb-4">"I was worried about my car's electronics. They used specialized gear. Very professional."</p>
+                     <span class="text-xs font-bold text-euro-dark bg-euro-accent px-2 py-1 rounded-full">LUXURY SAFE START</span>
+                </div>
+
+                <!-- Case Study 3 (Basement) -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="flex items-center gap-4 mb-4">
+                         <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center"><i class="fas fa-user text-slate-400"></i></div>
+                        <div><h4 class="font-bold text-euro-dark">Michelle R.</h4><span class="text-xs text-slate-500">Dubai Marina | Basement B3</span></div>
+                    </div>
+                    <p class="text-slate-600 italic mb-4">"Tow truck couldn't fit in my basement parking. EuroSwift's mobile unit got in easily."</p>
+                    <span class="text-xs font-bold text-blue-600 bg-blue-100 px-2 py-1 rounded-full">BASEMENT RESCUE</span>
+                </div>
+
+                <!-- Case Study 4 (Highway) -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                     <div class="flex items-center gap-4 mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/85.jpg" class="w-12 h-12 rounded-full" alt="Raj">
+                        <div><h4 class="font-bold text-euro-dark">Raj P.</h4><span class="text-xs text-slate-500">SZR Shoulder | Rush Hour</span></div>
+                    </div>
+                    <p class="text-slate-600 italic mb-4">"Dangerous spot on Sheikh Zayed Road. They prioritized me and arrived incredibly fast with safety lights."</p>
+                    <span class="text-xs font-bold text-red-600 bg-red-100 px-2 py-1 rounded-full">EMERGENCY HIGHWAY</span>
+                </div>
+
+                 <!-- Case Study 5 (Desert/Late Night) -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="flex items-center gap-4 mb-4">
+                         <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center"><i class="fas fa-campground text-slate-400"></i></div>
+                        <div><h4 class="font-bold text-euro-dark">Omar Al-F.</h4><span class="text-xs text-slate-500">Al Qudra | 2:00 AM</span></div>
+                    </div>
+                    <p class="text-slate-600 italic mb-4">"Camping trip, battery died from lights. Thought we were stuck all night. Amazing 24/7 service."</p>
+                    <span class="text-xs font-bold text-orange-600 bg-orange-100 px-2 py-1 rounded-full">OFF-ROAD RECOVERY</span>
+                </div>
+
+                 <!-- Case Study 6 (Family) -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" class="w-12 h-12 rounded-full" alt="Emma">
+                        <div><h4 class="font-bold text-euro-dark">Emma W.</h4><span class="text-xs text-slate-500">Springs | School Run</span></div>
+                    </div>
+                    <p class="text-slate-600 italic mb-4">"Car wouldn't start before school. Tech was polite, fast, and even checked my tires. A+ service."</p>
+                    <span class="text-xs font-bold text-green-600 bg-green-100 px-2 py-1 rounded-full">FAMILY ASSISTANCE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT US ================= -->
+    <section id="about" class="py-24 bg-slate-100">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2">
+                <img src="https://images.unsplash.com/photo-1606327004079-b642ea35e9fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="EuroSwift Team Dubai" class="rounded-3xl shadow-2xl rotate-3 hover:rotate-0 transition duration-500">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-euro-accent font-bold uppercase tracking-widest">About EuroSwift</span>
+                <h2 class="text-4xl font-bold text-euro-dark mt-2 mb-6">More Than Just a Jumpstart. We Are Dubai's Vehicle Guardians.</h2>
+                <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                    Dubai’s lifestyle is fast — no one has time to wait hours for help in the heat. That’s why EuroSwift was built around three core principles: <strong>Speed, Honesty, and Care</strong>.
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                    We aren't a faceless app. We are a team of dedicated professionals who have proudly served thousands of expats, families, and professionals. When you call us, you get a warm smile, quick hands, and the assurance that you are safe.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="border-l-4 border-euro-accent pl-4">
+                        <h4 class="font-black text-3xl text-euro-dark">5k+</h4>
+                        <p class="text-slate-500">Drivers Rescued</p>
+                    </div>
+                    <div class="border-l-4 border-euro-accent pl-4">
+                        <h4 class="font-black text-3xl text-euro-dark">99.8%</h4>
+                        <p class="text-slate-500">5-Star Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- ================= COMPARISON TABLE ================= -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-euro-dark">Why You'll Love Our Service</h2>
+            </div>
+            <div class="bg-slate-50 rounded-3xl shadow-xl overflow-hidden border border-slate-100">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-euro-dark text-white">
+                            <th class="p-5">Feature</th>
+                            <th class="p-5 bg-euro-accent text-euro-darker font-black">EuroSwift Auto</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr><td class="p-5 font-medium">Response Time</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">⚡ 8 Minutes (Fastest in Dubai)</td></tr>
+                        <tr><td class="p-5 font-medium">Availability</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">🌙 True 24/7 Emergency</td></tr>
+                        <tr><td class="p-5 font-medium">Coverage Area</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">🏙️ JLT, Marina, Business Bay, Deira +</td></tr>
+                        <tr><td class="p-5 font-medium">Vehicle Types</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">🚙 SUV, Sedan, Luxury, Hybrid/EV</td></tr>
+                        <tr><td class="p-5 font-medium">Safety Level</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">🛡️ Premium Tools (Zero Risk)</td></tr>
+                        <tr><td class="p-5 font-medium">Satisfaction</td><td class="p-5 bg-yellow-50/50 font-bold text-euro-darker">❤️ 100% Guarantee</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="py-24 bg-euro-red relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-6xl font-black text-white mb-8">STRANDED? DON'T PANIC.</h2>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                 <a href="tel:+971500000000" class="flex items-center justify-center gap-3 bg-white text-euro-red px-10 py-6 rounded-full font-black text-2xl transition transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-phone-alt animate-pulse"></i> CALL NOW
+                </a>
+            </div>
+            <p class="text-white/80 mt-6 font-medium">Average dispatch time: 2 minutes</p>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-euro-darker text-slate-500 py-16">
+        <div class="container mx-auto px-4 text-center md:text-left grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <a href="#" class="text-3xl font-black text-white italic tracking-tighter mb-4 block">
+                    EURO<span class="text-euro-accent">SWIFT</span>
+                </a>
+                <p class="mb-4">Dubai's trusted vehicle rescue team. Fast, affordable, and always professional.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Quick Links</h4>
+                 <ul class="space-y-2">
+                    <li><a href="#services" class="hover:text-euro-accent">Services</a></li>
+                    <li><a href="#luxury" class="hover:text-euro-accent">Luxury Cars</a></li>
+                    <li><a href="#about" class="hover:text-euro-accent">About Us</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Contact 24/7</h4>
+                 <p class="text-white text-2xl font-bold"><a href="tel:+971500000000">+971 50 000 0000</a></p>
+                 <div class="flex justify-center md:justify-start gap-4 mt-4 text-2xl">
+                    <a href="#" class="hover:text-euro-accent"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-euro-accent"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/971500000000" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:scale-110 transition">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JS for Mobile Menu & Scroll -->
+    <script>
+        // Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        // Sticky Header Transition
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                // Scrolled state: solid, blurred, smaller padding
+                header.classList.remove('py-4', 'bg-transparent');
+                header.classList.add('py-2', 'bg-euro-dark/95', 'backdrop-blur-md', 'border-b', 'border-white/5', 'shadow-lg');
+            } else {
+                // Top state: transparent, larger padding
+                header.classList.add('py-4', 'bg-transparent');
+                header.classList.remove('py-2', 'bg-euro-dark/95', 'backdrop-blur-md', 'border-b', 'border-white/5', 'shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
